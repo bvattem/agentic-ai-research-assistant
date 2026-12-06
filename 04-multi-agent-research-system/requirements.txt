@@ -1,0 +1,10 @@
+langgraph
+langchain
+langchain-tavily
+pydantic
+python-dotenv
+
+# LLM providers (choose with LLM_PROVIDER in .env)
+langchain-openai        # openai (default)
+langchain-ollama        # ollama
+langchain-huggingface   # huggingface (LLaMA); also: pip install transformers torch accelerate

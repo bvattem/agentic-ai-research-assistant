@@ -1,0 +1,32 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sqlite3
+
+# macOS
+.DS_Store
+
+database/
+02-rag-document-qa/data/
+# Saved chat sessions (project 01)
+01-tool-calling-agent/memory/*.json

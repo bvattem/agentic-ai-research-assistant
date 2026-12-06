@@ -1,0 +1,16 @@
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-chroma
+chromadb
+pypdf
+fastapi
+uvicorn
+pydantic
+python-dotenv
+
+# LLM providers (choose with LLM_PROVIDER in .env)
+langchain-openai        # openai (default)
+langchain-ollama        # ollama
+langchain-huggingface   # huggingface (LLaMA); also: pip install transformers torch accelerate
+#   Hugging Face embeddings also need: pip install sentence-transformers
